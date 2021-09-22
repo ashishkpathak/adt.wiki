@@ -1,0 +1,11 @@
+ADT Wiki
+
+Introduction:
+
+Installation:
+a. Download a copy of adt for your platform.
+b. Initialise the tool.
+c. Ready to use.
+ 
+
+
